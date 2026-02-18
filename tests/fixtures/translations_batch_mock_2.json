@@ -1,0 +1,75 @@
+{
+  "session_id": "2025-10-07_11-00-00",
+  "urls_processed": 1,
+  "total_processing_time_seconds": 5.67,
+  "results": [
+    {
+      "url": "https://example.com/page3",
+      "timestamp": "2025-10-07T11:00:00Z",
+      "source_language": "en",
+      "source_text": "This is a test with a valve.",
+      "source_word_count": 7,
+      "firecrawl_metadata": {},
+      "translations": {
+        "dutch": {
+          "target_language": "nl",
+          "text": "Dit is een test met een ventiel.",
+          "word_count": 7,
+          "character_count": 30,
+          "deepl_metadata": {
+            "detected_source_lang": "EN"
+          },
+          "quality_assessment": {
+            "model": "xcomet-xl",
+            "sentence_level": {
+              "overall_score": 0.88,
+              "segments": []
+            },
+            "word_level": {
+              "error_span_count": 1,
+              "error_breakdown": { "minor": 1, "major": 0, "critical": 0 },
+              "error_density_per_100_words": 14.28,
+              "technical_term_issues": 1,
+              "error_spans": [
+                {
+                  "text": "ventiel",
+                  "position": [23, 30],
+                  "source_text": "valve",
+                  "severity": "minor",
+                  "category": "terminology",
+                  "is_technical_term": true,
+                  "context": "Dit is een test met een ventiel."
+                }
+              ]
+            },
+            "completeness": { "score": 1.0, "omissions_detected": false }
+          }
+        },
+        "german": {
+          "target_language": "de",
+          "text": "Dies ist ein Test mit einem Ventil.",
+          "word_count": 7,
+          "character_count": 33,
+          "deepl_metadata": {
+            "detected_source_lang": "EN"
+          },
+          "quality_assessment": {
+            "model": "xcomet-xl",
+            "sentence_level": {
+              "overall_score": 0.94,
+              "segments": []
+            },
+            "word_level": {
+              "error_span_count": 0,
+              "error_breakdown": { "minor": 0, "major": 0, "critical": 0 },
+              "error_density_per_100_words": 0,
+              "technical_term_issues": 0,
+              "error_spans": []
+            },
+            "completeness": { "score": 1.0, "omissions_detected": false }
+          }
+        }
+      }
+    }
+  ]
+}

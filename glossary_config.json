@@ -1,0 +1,9 @@
+{
+  "glossaries": {
+    "nl": "b1aa3cdb-c394-4cf4-940e-6a105beccdab",
+    "de": "e71bd383-2ca5-4589-9dff-60520a72091f",
+    "fr": "9874ae24-3967-41f2-b8d7-5d9c811e042e"
+  },
+  "created": "auto-generated",
+  "note": "Use these IDs in translate_text() with glossary_id parameter"
+}

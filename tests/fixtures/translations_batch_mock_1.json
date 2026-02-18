@@ -1,0 +1,134 @@
+
+{
+  "session_id": "2025-10-07_10-00-00",
+  "urls_processed": 2,
+  "total_processing_time_seconds": 12.34,
+  "results": [
+    {
+      "url": "https://example.com/page1",
+      "timestamp": "2025-10-07T10:00:00Z",
+      "source_language": "en",
+      "source_text": "This is a test with a manifold.",
+      "source_word_count": 7,
+      "firecrawl_metadata": {},
+      "translations": {
+        "dutch": {
+          "target_language": "nl",
+          "text": "Dit is een test met een spruitstuk.",
+          "word_count": 7,
+          "character_count": 33,
+          "deepl_metadata": {
+            "detected_source_lang": "EN"
+          },
+          "quality_assessment": {
+            "model": "xcomet-xl",
+            "sentence_level": {
+              "overall_score": 0.85,
+              "segments": []
+            },
+            "word_level": {
+              "error_span_count": 1,
+              "error_breakdown": { "minor": 1, "major": 0, "critical": 0 },
+              "error_density_per_100_words": 14.28,
+              "technical_term_issues": 1,
+              "error_spans": [
+                {
+                  "text": "spruitstuk",
+                  "position": [23, 33],
+                  "source_text": "manifold",
+                  "severity": "minor",
+                  "category": "terminology",
+                  "is_technical_term": true,
+                  "context": "Dit is een test met een spruitstuk."
+                }
+              ]
+            },
+            "completeness": { "score": 1.0, "omissions_detected": false }
+          }
+        },
+        "german": {
+          "target_language": "de",
+          "text": "Dies ist ein Test mit einem Verteiler.",
+          "word_count": 7,
+          "character_count": 35,
+          "deepl_metadata": {
+            "detected_source_lang": "EN"
+          },
+          "quality_assessment": {
+            "model": "xcomet-xl",
+            "sentence_level": {
+              "overall_score": 0.92,
+              "segments": []
+            },
+            "word_level": {
+              "error_span_count": 0,
+              "error_breakdown": { "minor": 0, "major": 0, "critical": 0 },
+              "error_density_per_100_words": 0,
+              "technical_term_issues": 0,
+              "error_spans": []
+            },
+            "completeness": { "score": 1.0, "omissions_detected": false }
+          }
+        }
+      }
+    },
+    {
+      "url": "https://example.com/page2",
+      "timestamp": "2025-10-07T10:00:05Z",
+      "source_language": "en",
+      "source_text": "Another test with CNC.",
+      "source_word_count": 4,
+      "firecrawl_metadata": {},
+      "translations": {
+        "dutch": {
+          "target_language": "nl",
+          "text": "Nog een test met CNC.",
+          "word_count": 5,
+          "character_count": 21,
+          "deepl_metadata": {
+            "detected_source_lang": "EN"
+          },
+          "quality_assessment": {
+            "model": "xcomet-xl",
+            "sentence_level": {
+              "overall_score": 0.95,
+              "segments": []
+            },
+            "word_level": {
+              "error_span_count": 0,
+              "error_breakdown": { "minor": 0, "major": 0, "critical": 0 },
+              "error_density_per_100_words": 0,
+              "technical_term_issues": 0,
+              "error_spans": []
+            },
+            "completeness": { "score": 1.0, "omissions_detected": false }
+          }
+        },
+        "german": {
+          "target_language": "de",
+          "text": "Ein weiterer Test mit CNC.",
+          "word_count": 5,
+          "character_count": 26,
+          "deepl_metadata": {
+            "detected_source_lang": "EN"
+          },
+          "quality_assessment": {
+            "model": "xcomet-xl",
+            "sentence_level": {
+              "overall_score": 0.98,
+              "segments": []
+            },
+            "word_level": {
+              "error_span_count": 0,
+              "error_breakdown": { "minor": 0, "major": 0, "critical": 0 },
+              "error_density_per_100_words": 0,
+              "technical_term_issues": 0,
+              "error_spans": []
+            },
+            "completeness": { "score": 1.0, "omissions_detected": false }
+          }
+        }
+      }
+    }
+  ]
+}
